@@ -126,7 +126,12 @@ To get the latest version:
     claude plugin marketplace update clay-stack
     claude plugin update clay-stack@clay-stack
 
-Then run `/clay-stack:setup` once. It is optional: without it, questions go to the chat and
+Then, in Claude Code, load it and run setup once:
+
+    /reload-plugins
+    /clay-stack:setup
+
+Setup is optional: without it, questions go to the chat and
 reports use your default style, or a clay.com-inspired one.
 
 Commands are prefixed with the plugin name, such as `/clay-stack:lets-cook`.
