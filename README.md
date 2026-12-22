@@ -114,9 +114,9 @@ workflow's description. A hook blocks Claude from publishing while any node is f
 
 ## Using it
 
-Install it from its repository. Replace `<owner>/<repo>` with where this repo lives:
+Install it from its repository:
 
-    claude plugin marketplace add <owner>/<repo>
+    claude plugin marketplace add matthew-the-kiln/clay-stack
     claude plugin install clay-stack@clay-stack
 
 A private repository needs git access to it on your machine.

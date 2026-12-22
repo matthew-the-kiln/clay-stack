@@ -1,30 +1,35 @@
 # Fallback report style
 
-Inspired by the look of clay.com, for users with no default style. It is the user's own report:
+Minimal, with clay.com's colours, for users with no default style. It is the user's own report:
 use no Clay logo, mascot or artwork, and never present it as published by Clay.
+
+## Layout
+
+One centred column, max width 720px, 32px between sections.
+
+1. A small lowercase line: the period, and anything to flag such as partial data.
+2. A headline with the workflow name and the main result. Put only the result in `<em>`,
+   in the accent colour.
+3. One plain sentence on what ran.
+4. Up to four headline numbers in a row, between two thin lines.
+5. One small table per breakdown: name, number, share. No charts, bars, coloured cards or
+   badges.
 
 ## Colours
 
-| Use | Value |
-|---|---|
-| Page background | `#fffcfa` (warm off-white) |
-| Panel | `#f9f8f6` |
-| Border | `#dad4c8` |
-| Text | `#1b1a18` |
-| Muted text | `#55534e` |
-| Blue accent | `#0382f7`, soft `#d7ebfe` |
-| Green, done | `#078a52`, soft `#dbffe0` |
-| Yellow, attention | `#d08a11`, soft `#fff8d2` |
-| Red, failed | `#dd2c53`, soft `#ffebec` |
-| Pink highlight | `#ff7ad5`, soft `#ffe5f7` |
-
-Dark mode: background `#1b1a18`, panel `#363430`, border `#55534e`, text `#f9f8f6`, muted
-`#c0bbaf`, same accents.
+| Use | Light | Dark |
+|---|---|---|
+| Background | `#fffcfa` | `#1b1a18` |
+| Panel | `#f9f8f6` | `#24221f` |
+| Text | `#1b1a18` | `#f9f8f6` |
+| Muted text | `#55534e` | `#c0bbaf` |
+| Line | `#dad4c8` | `#3c3933` |
+| Accent | `#0667d9` | `#4ca8fd` |
 
 ## Type and shape
 
-- Font: `Inter, system-ui, -apple-system, sans-serif`. Load no external fonts.
-- Large, tight headline; small uppercase labels.
-- Rounded panels (14px) with a 1px border and no heavy shadows.
-- Big numbers in stat cards, each with a soft accent background.
-- Use colour to mean something, and pair it with a word so it is not the only signal.
+- `DM Sans` for text and `Fragment Mono` for small lowercase labels, from Google Fonts, with
+  `system-ui` and `ui-monospace` as fallbacks.
+- Headline `clamp(34px, 6vw, 54px)`, weight 500, tight letter spacing. Headline numbers 30px.
+- Tables sit in a panel with a 1px border and 24px corners, rows split by 1px lines, numbers
+  right-aligned and tabular. No shadows.
