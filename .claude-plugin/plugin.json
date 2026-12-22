@@ -1,0 +1,6 @@
+{
+  "name": "clay-stack",
+  "version": "1.0.0",
+  "description": "Standards for building Clay Workflows.",
+  "author": { "name": "Matthew Lubi" }
+}

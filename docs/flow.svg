@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="220" viewBox="0 0 960 220" role="img" aria-labelledby="title desc">
+  <title id="title">The clay-stack flow</title>
+  <desc id="desc">Ask, confirm, build, QA, ship. You answer questions, approve the plan, approve test runs and say when to publish.</desc>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .ink { fill: #0c121a; }
+    .muted { fill: #4b525d; }
+    .accent { fill: #5537eb; }
+    .wire { fill: none; stroke: #5537eb; stroke-width: 1.4; opacity: 0.5; }
+    .spark { fill: none; stroke: #5537eb; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 10 300; stroke-dashoffset: 10; animation: travel 6.0s ease-in-out infinite; }
+    .glow { fill: #5537eb14; stroke: #5537eb; stroke-width: 1.8; opacity: 0; animation: glow 6.0s ease-in-out infinite; }
+    @keyframes travel { 0% { stroke-dashoffset: 10; } 10%, 100% { stroke-dashoffset: -100; } }
+    @keyframes glow { 0% { opacity: 0; } 4%, 16% { opacity: 1; } 24%, 100% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .spark, .glow { animation: none; } .spark { display: none; } }
+  </style>
+  <defs>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.1" fill="#c3c9d2"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M1 1 L8 5 L1 9" fill="none" stroke="#5537eb" stroke-width="1.6"/>
+    </marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="959" height="219" rx="16" fill="#f6f8fa" stroke="#d4d8de"/>
+  <rect x="0.5" y="0.5" width="959" height="219" rx="16" fill="url(#dots)" stroke="#d4d8de"/>
+  <text x="25" y="38" class="mono accent" font-size="13" letter-spacing="1.4">/CLAY-STACK:LETS-COOK</text>
+  <path class="wire" d="M175 118 L212 118" marker-end="url(#arrow)"/>
+  <path class="spark" style="animation-delay:0.6s" d="M175 118 L212 118" pathLength="100"/>
+  <rect x="25" y="62" width="150" height="112" rx="12" fill="#ffffff" stroke="#d4d8de"/>
+  <rect class="glow" style="animation-delay:0.0s" x="25" y="62" width="150" height="112" rx="12"/>
+  <text x="41" y="88" class="mono muted" font-size="11">STEP 1</text>
+  <text x="41" y="114" class="sans ink" font-size="19" font-weight="600">Ask</text>
+  <text x="41" y="135" class="sans muted" font-size="12">questions first</text>
+  <text x="41" y="159" class="mono accent" font-size="11">you answer</text>
+  <path class="wire" d="M365 118 L402 118" marker-end="url(#arrow)"/>
+  <path class="spark" style="animation-delay:1.8s" d="M365 118 L402 118" pathLength="100"/>
+  <rect x="215" y="62" width="150" height="112" rx="12" fill="#ffffff" stroke="#d4d8de"/>
+  <rect class="glow" style="animation-delay:1.2s" x="215" y="62" width="150" height="112" rx="12"/>
+  <text x="231" y="88" class="mono muted" font-size="11">STEP 2</text>
+  <text x="231" y="114" class="sans ink" font-size="19" font-weight="600">Confirm</text>
+  <text x="231" y="135" class="sans muted" font-size="12">plan played back</text>
+  <text x="231" y="159" class="mono accent" font-size="11">you approve</text>
+  <path class="wire" d="M555 118 L592 118" marker-end="url(#arrow)"/>
+  <path class="spark" style="animation-delay:3.0s" d="M555 118 L592 118" pathLength="100"/>
+  <rect x="405" y="62" width="150" height="112" rx="12" fill="#ffffff" stroke="#d4d8de"/>
+  <rect class="glow" style="animation-delay:2.4s" x="405" y="62" width="150" height="112" rx="12"/>
+  <text x="421" y="88" class="mono muted" font-size="11">STEP 3</text>
+  <text x="421" y="114" class="sans ink" font-size="19" font-weight="600">Build</text>
+  <text x="421" y="135" class="sans muted" font-size="12">builds the draft</text>
+  <text x="421" y="159" class="mono muted" font-size="11">AI works</text>
+  <path class="wire" d="M745 118 L782 118" marker-end="url(#arrow)"/>
+  <path class="spark" style="animation-delay:4.2s" d="M745 118 L782 118" pathLength="100"/>
+  <rect x="595" y="62" width="150" height="112" rx="12" fill="#ffffff" stroke="#d4d8de"/>
+  <rect class="glow" style="animation-delay:3.6s" x="595" y="62" width="150" height="112" rx="12"/>
+  <text x="611" y="88" class="mono muted" font-size="11">STEP 4</text>
+  <text x="611" y="114" class="sans ink" font-size="19" font-weight="600">QA</text>
+  <text x="611" y="135" class="sans muted" font-size="12">test the build</text>
+  <text x="611" y="159" class="mono accent" font-size="11">you approve runs</text>
+  <rect x="785" y="62" width="150" height="112" rx="12" fill="#ffffff" stroke="#d4d8de"/>
+  <rect class="glow" style="animation-delay:4.8s" x="785" y="62" width="150" height="112" rx="12"/>
+  <text x="801" y="88" class="mono muted" font-size="11">STEP 5</text>
+  <text x="801" y="114" class="sans ink" font-size="19" font-weight="600">Ship</text>
+  <text x="801" y="135" class="sans muted" font-size="12">publish + alert</text>
+  <text x="801" y="159" class="mono accent" font-size="11">you say when</text>
+  <text x="25" y="202" class="sans muted" font-size="12">Nothing is built before you approve, and nothing goes live without your word.</text>
+</svg>

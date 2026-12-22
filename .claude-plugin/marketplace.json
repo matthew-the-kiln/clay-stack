@@ -1,0 +1,8 @@
+{
+  "name": "clay-stack",
+  "description": "Skills that keep you in control of how a Clay Workflow gets built.",
+  "owner": { "name": "Matthew Lubi" },
+  "plugins": [
+    { "name": "clay-stack", "source": "./", "description": "Ask, confirm, build, test and ship Clay Workflows." }
+  ]
+}

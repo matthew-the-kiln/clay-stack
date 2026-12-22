@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="270" viewBox="0 0 960 270" role="img" aria-labelledby="title desc">
+  <title id="title">The let-claude-cook flow</title>
+  <desc id="desc">Ask, then four agents each create an idea, which are combined into one at confirm, followed by build, QA and ship.</desc>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .ink { fill: #e6edf3; }
+    .muted { fill: #9198a1; }
+    .accent { fill: #9d8cff; }
+    .wire { fill: none; stroke: #9d8cff; stroke-width: 1.4; opacity: 0.5; }
+    .spark { fill: none; stroke: #9d8cff; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 10 300; stroke-dashoffset: 10; animation: travel 6.0s ease-in-out infinite; }
+    .glow { fill: #9d8cff24; stroke: #9d8cff; stroke-width: 1.8; opacity: 0; animation: glow 6.0s ease-in-out infinite; }
+    @keyframes travel { 0% { stroke-dashoffset: 10; } 10%, 100% { stroke-dashoffset: -100; } }
+    @keyframes glow { 0% { opacity: 0; } 4%, 16% { opacity: 1; } 24%, 100% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .spark, .glow { animation: none; } .spark { display: none; } }
+  </style>
+  <defs>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.1" fill="#2b323c"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M1 1 L8 5 L1 9" fill="none" stroke="#9d8cff" stroke-width="1.6"/>
+    </marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="959" height="269" rx="16" fill="#0d1117" stroke="#30363d"/>
+  <rect x="0.5" y="0.5" width="959" height="269" rx="16" fill="url(#dots)" stroke="#30363d"/>
+  <text x="25" y="38" class="mono accent" font-size="13" letter-spacing="1.4">/CLAY-STACK:LET-CLAUDE-COOK</text>
+  <rect x="25" y="86" width="120" height="112" rx="12" fill="#161b22" stroke="#30363d"/>
+  <rect class="glow" style="animation-delay:0.0s" x="25" y="86" width="120" height="112" rx="12"/>
+  <text x="39" y="112" class="mono muted" font-size="11">STEP 1</text>
+  <text x="39" y="138" class="sans ink" font-size="19" font-weight="600">Ask</text>
+  <text x="39" y="159" class="sans muted" font-size="12">questions first</text>
+  <text x="39" y="183" class="mono accent" font-size="11">you answer</text>
+  <path class="wire" d="M145 142 C 172 142, 168 76, 195 76"/>
+  <path class="spark" style="animation-delay:0.5s" d="M145 142 C 172 142, 168 76, 195 76" pathLength="100"/>
+  <rect x="195" y="61" width="100" height="30" rx="8" fill="#161b22" stroke="#30363d" stroke-dasharray="3 3"/>
+  <rect class="glow" style="animation-delay:1.0s" x="195" y="61" width="100" height="30" rx="8"/>
+  <text x="245" y="80" text-anchor="middle" class="mono muted" font-size="11">idea 1</text>
+  <path class="wire" d="M295 76 C 322 76, 318 142, 345 142"/>
+  <path class="spark" style="animation-delay:1.5s" d="M295 76 C 322 76, 318 142, 345 142" pathLength="100"/>
+  <path class="wire" d="M145 142 C 172 142, 168 120, 195 120"/>
+  <path class="spark" style="animation-delay:0.5s" d="M145 142 C 172 142, 168 120, 195 120" pathLength="100"/>
+  <rect x="195" y="105" width="100" height="30" rx="8" fill="#161b22" stroke="#30363d" stroke-dasharray="3 3"/>
+  <rect class="glow" style="animation-delay:1.0s" x="195" y="105" width="100" height="30" rx="8"/>
+  <text x="245" y="124" text-anchor="middle" class="mono muted" font-size="11">idea 2</text>
+  <path class="wire" d="M295 120 C 322 120, 318 142, 345 142"/>
+  <path class="spark" style="animation-delay:1.5s" d="M295 120 C 322 120, 318 142, 345 142" pathLength="100"/>
+  <path class="wire" d="M145 142 C 172 142, 168 164, 195 164"/>
+  <path class="spark" style="animation-delay:0.5s" d="M145 142 C 172 142, 168 164, 195 164" pathLength="100"/>
+  <rect x="195" y="149" width="100" height="30" rx="8" fill="#161b22" stroke="#30363d" stroke-dasharray="3 3"/>
+  <rect class="glow" style="animation-delay:1.0s" x="195" y="149" width="100" height="30" rx="8"/>
+  <text x="245" y="168" text-anchor="middle" class="mono muted" font-size="11">idea 3</text>
+  <path class="wire" d="M295 164 C 322 164, 318 142, 345 142"/>
+  <path class="spark" style="animation-delay:1.5s" d="M295 164 C 322 164, 318 142, 345 142" pathLength="100"/>
+  <path class="wire" d="M145 142 C 172 142, 168 208, 195 208"/>
+  <path class="spark" style="animation-delay:0.5s" d="M145 142 C 172 142, 168 208, 195 208" pathLength="100"/>
+  <rect x="195" y="193" width="100" height="30" rx="8" fill="#161b22" stroke="#30363d" stroke-dasharray="3 3"/>
+  <rect class="glow" style="animation-delay:1.0s" x="195" y="193" width="100" height="30" rx="8"/>
+  <text x="245" y="212" text-anchor="middle" class="mono muted" font-size="11">idea 4</text>
+  <path class="wire" d="M295 208 C 322 208, 318 142, 345 142"/>
+  <path class="spark" style="animation-delay:1.5s" d="M295 208 C 322 208, 318 142, 345 142" pathLength="100"/>
+  <rect x="345" y="86" width="120" height="112" rx="12" fill="#161b22" stroke="#30363d"/>
+  <rect class="glow" style="animation-delay:2.0s" x="345" y="86" width="120" height="112" rx="12"/>
+  <text x="359" y="112" class="mono muted" font-size="11">STEP 2</text>
+  <text x="359" y="138" class="sans ink" font-size="19" font-weight="600">Confirm</text>
+  <text x="359" y="159" class="sans muted" font-size="12">one solid idea</text>
+  <text x="359" y="183" class="mono accent" font-size="11">you approve</text>
+  <rect x="501" y="86" width="120" height="112" rx="12" fill="#161b22" stroke="#30363d"/>
+  <rect class="glow" style="animation-delay:3.0s" x="501" y="86" width="120" height="112" rx="12"/>
+  <text x="515" y="112" class="mono muted" font-size="11">STEP 3</text>
+  <text x="515" y="138" class="sans ink" font-size="19" font-weight="600">Build</text>
+  <text x="515" y="159" class="sans muted" font-size="12">draft in Clay</text>
+  <text x="515" y="183" class="mono muted" font-size="11">AI works</text>
+  <rect x="657" y="86" width="120" height="112" rx="12" fill="#161b22" stroke="#30363d"/>
+  <rect class="glow" style="animation-delay:4.0s" x="657" y="86" width="120" height="112" rx="12"/>
+  <text x="671" y="112" class="mono muted" font-size="11">STEP 4</text>
+  <text x="671" y="138" class="sans ink" font-size="19" font-weight="600">QA</text>
+  <text x="671" y="159" class="sans muted" font-size="12">test the build</text>
+  <text x="671" y="183" class="mono accent" font-size="11">you approve</text>
+  <rect x="813" y="86" width="120" height="112" rx="12" fill="#161b22" stroke="#30363d"/>
+  <rect class="glow" style="animation-delay:5.0s" x="813" y="86" width="120" height="112" rx="12"/>
+  <text x="827" y="112" class="mono muted" font-size="11">STEP 5</text>
+  <text x="827" y="138" class="sans ink" font-size="19" font-weight="600">Ship</text>
+  <text x="827" y="159" class="sans muted" font-size="12">publish + alert</text>
+  <text x="827" y="183" class="mono accent" font-size="11">you say when</text>
+  <path class="wire" d="M465 142 L498 142" marker-end="url(#arrow)"/>
+  <path class="spark" style="animation-delay:2.5s" d="M465 142 L498 142" pathLength="100"/>
+  <path class="wire" d="M621 142 L654 142" marker-end="url(#arrow)"/>
+  <path class="spark" style="animation-delay:3.5s" d="M621 142 L654 142" pathLength="100"/>
+  <path class="wire" d="M777 142 L810 142" marker-end="url(#arrow)"/>
+  <path class="spark" style="animation-delay:4.5s" d="M777 142 L810 142" pathLength="100"/>
+  <text x="25" y="250" class="sans muted" font-size="12">Four ideas, one solid plan. Nothing is built before you approve.</text>
+</svg>
