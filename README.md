@@ -53,7 +53,7 @@ Start with `/clay-stack:lets-cook` and say what you want:
 |---|---|---|---|
 | 1. Ask | The AI asks about everything the task needs | Answer, or delegate with "your call" | `lets-cook` |
 | 2. Confirm | The AI plays the plan back | Approve or correct it | `did-ya-get-it` |
-| 3. Build | The AI builds it in draft, one group at a time | Answer anything new that comes up | `cook-workflows`, `cook-nodes` |
+| 3. Build | The AI builds it in draft, one group at a time | Answer anything new that comes up | `cook-workflows`, `cook-nodes`, `cost-cut` |
 | 4. QA | If you want it, each group is tested | Say yes, then approve each test run | `taste-test` (WIP) |
 | 5. Ship | The workflow is published and an alert is suggested | Say when to publish | `cook-workflows` |
 
@@ -82,6 +82,7 @@ points are combined into one idea for you to approve before anything is built.
 | `whats-cooking` | Explains a workflow, function or group and its credit cost |
 | `cook-workflows` | Names, triggers, grouping, tidying, publishing and failed-run recovery |
 | `cook-nodes` | Code, conditional, AI agent, waterfall, delay, CRM and HTTP nodes |
+| `cost-cut` | Spends fewer credits: free checks first, and paid steps only for what is missing |
 | `taste-test` (WIP) | Testing workflows and nodes |
 
 Why there is no otherwise/else path: [conditional nodes](docs/conditional-nodes.md).

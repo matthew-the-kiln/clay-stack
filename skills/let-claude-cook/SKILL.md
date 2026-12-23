@@ -24,7 +24,7 @@ The designers can only read files. Following the reading rules in `clay-stack:le
 ## 3. Send out four designers
 
 Start four `clay-stack:workflow-chef` agents in one message. Give each the same brief: the
-absolute paths of those files and of the `cook-workflows` and `cook-nodes` skills. There are no
+absolute paths of those files and of the `cook-workflows`, `cook-nodes` and `cost-cut` skills. There are no
 separate angles. Every designer aims for a design that is all of these at once:
 
 - simple: the fewest nodes and the plainest logic;

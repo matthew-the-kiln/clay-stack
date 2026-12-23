@@ -7,10 +7,15 @@ description: clay-stack standards for whole Clay workflows. Use before building 
 
 ## Workflow and function names
 
-`[Project] What It Does`, in Title Case, such as "[Acme] Registrant Intake" for a workflow or
-"[Acme] Find Work Email" for a function. Ask for the project name if the user has not given
-it, then suggest the rest and wait for confirmation. Do not rename an existing workflow or
-function unless asked.
+Use Title Case. Functions start with `FN-`, so they stand out from workflows:
+
+| Type | Format | Example |
+|---|---|---|
+| Workflow | `[Project] What It Does` | [Acme] Registrant Intake |
+| Function | `[FN-Project] What It Does` | [FN-Acme] Find Work Email |
+
+Ask for the project name if the user has not given it, then suggest the rest and wait for
+confirmation. Do not rename an existing workflow or function unless asked.
 
 ## Triggers
 
@@ -22,6 +27,10 @@ Follow `clay-stack:cook-nodes` for every node.
 
 **Keep it simple.** Use the fewest nodes and the plainest design that does the job. Complexity
 is fine when the task needs it; say why.
+
+**Check first, pay later.** Follow `clay-stack:cost-cut` whenever the workflow has paid steps:
+use the data the trigger already gives, run free checks before paid steps, and enrich only what
+is missing.
 
 **Build in modules.** Build one group at a time. Do not test between groups: `clay-stack:taste-test`
 comes last, and only if the user says yes.

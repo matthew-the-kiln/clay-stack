@@ -58,6 +58,46 @@ def build_lead_summary(
 ):
 ```
 
+**Plain word lists, with patterns built where they are used.** Keep the values to match, such as
+job titles or keywords, in plain lists at the top, one list per group. Never put regex symbols in
+them. When matching needs regex, one small builder turns a list into a pattern, inside the
+function that uses it. In a phrase, ` ... ` means any words can go in between:
+
+```python
+ANY_WORDS = " ... "
+
+CTO_TITLES = ["cto", "chief ... technology ... officer"]
+CIO_TITLES = ["cio", "chief information officer"]
+
+
+def build_phrase_pattern(phrase):
+    parts = [
+        r"[ -]+".join(re.escape(word) for word in part.split())
+        for part in phrase.split(ANY_WORDS)
+    ]
+    return r"\b" + r"\b.*\b".join(parts) + r"\b"
+
+
+def build_pattern(phrases):
+    phrase_patterns = [build_phrase_pattern(phrase) for phrase in phrases]
+    return re.compile("|".join(phrase_patterns), re.IGNORECASE)
+
+
+def keep_titles(people, phrases):
+    pattern = build_pattern(phrases)
+    return [person for person in people if pattern.search(person["job_title"])]
+```
+
+- Match whole words. A plain `"cto" in title` also matches "director".
+- Use ` ... ` only where extra words are welcome. "chief ... information ... officer" would also
+  match "Chief Information Security Officer".
+- Build each pattern once per list, not once per record, since a code node stops after 1 second.
+  When the input is a list, also test the code with the most records it can receive.
+- When there is an order of preference, write it as steps that read top to bottom, not as rank
+  numbers.
+- When rewriting existing regex, compare old and new results on sample values and tell the user
+  what changed.
+
 **Shorten input reads.** Start `handler` with `get_input = context.get_input`, then use
 `get_input("email")`. Keep the full name, not `gi`.
 
@@ -87,7 +127,8 @@ Put the node JSON in a file and pass its absolute path to `--input`. A hook runs
 and blocks a save that fails or that it cannot read.
 
 The check catches what can be read from the code. It cannot tell whether code is readable,
-where an enum is missing, or every boolean or abbreviation, so review those yourself.
+where an enum is missing, where regex is mixed into a list, or every boolean or abbreviation, so
+review those yourself.
 
 When editing an existing node, run the check on its current code too, and tell the user
 what it finds. Do not rename output fields that other nodes read without asking.

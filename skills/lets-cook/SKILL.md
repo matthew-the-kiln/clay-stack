@@ -15,8 +15,9 @@ the task needs it, and say why.
 
 Find the project name. If the description does not give it, ask first.
 
-Read and reuse only what belongs to that project, such as workflows, functions and Claygents whose names
-start with `[<Project>]`. Show what you found so the user can add or remove items. Ask before
+Read and reuse only what belongs to that project, such as workflows, functions and Claygents
+whose names start with `[<Project>]` or, for functions, `[FN-<Project>]`. Older functions may
+not have the `FN-`, so look for both. Show what you found so the user can add or remove items. Ask before
 using anything shared or from outside the project, such as a CRM connection.
 
 ## 2. Ask what is missing
@@ -29,7 +30,7 @@ Use whatever is already there. Ask only what the description and the project do 
 - Offer choices and put the recommended one first.
 
 Cover only the topics the task needs, taking the details from `clay-stack:cook-workflows` and
-`clay-stack:cook-nodes`:
+`clay-stack:cook-nodes`. If it has paid steps, plan their order with `clay-stack:cost-cut`:
 
 | Batch | Asks about |
 |---|---|
